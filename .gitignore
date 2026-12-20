@@ -1,0 +1,41 @@
+# Local tools and development environments
+/.tools/
+/tools/
+/tool/
+/.tool/
+/.devcontainer/
+/devcontainer/
+.vscode/
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+
+# Verilator and simulator output
+/build/
+/obj_dir/
+/work/
+/transcript
+*.o
+*.a
+*.exe
+*.wlf
+*.vcd
+*.fst
+*.log
+coverage.dat
+
+# Keep evidence referenced by the bug reports
+!/reports/evidence/*.vcd
+!/reports/evidence/*.log
+
+# Temporary files
+~$*
+*.swp
+*~
+Thumbs.db
+.DS_Store
